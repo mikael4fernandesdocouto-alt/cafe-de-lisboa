@@ -14,7 +14,8 @@ const RESTAURANT = {
     sab: ['09:00', '21:00'],
     dom: ['09:00', '18:00']
   },
-  whatsapp: '5541999999999'
+  whatsapp: '5541999999999',
+  instagram: '@cafedelisboa.curitiba'
 };
 
 const CATEGORIES = [
