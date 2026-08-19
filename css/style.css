@@ -301,7 +301,7 @@ img { max-width: 100%; display: block; }
   padding: 8px 16px;
   scroll-snap-type: x proximity;
   scrollbar-width: none;
-  background: rgba(250, 246, 238, 0.94);
+  background: rgba(250, 246, 238, 0.92);
   -webkit-backdrop-filter: blur(10px);
   backdrop-filter: blur(10px);
 }
@@ -314,8 +314,7 @@ img { max-width: 100%; display: block; }
   display: inline-flex;
   align-items: center;
   height: var(--chips-h);
-  padding: 0 14px;
-  font-size: 0.82rem;
+  padding: 0 17px;
   font-size: 0.86rem;
   font-weight: 600;
   color: var(--ink-soft);

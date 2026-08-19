@@ -67,13 +67,12 @@
   /* ---------------- Chips ---------------- */
 
   function buildChips() {
-    var SHORT = { cafes: 'Cafés', gelados: 'Gelados', pastelaria: 'Pastelaria', brunch: 'Brunch', doces: 'Doces', bebidas: 'Bebidas' };
     CATEGORIES.forEach(function (cat, i) {
       var link = document.createElement('a');
       link.className = 'chip' + (i === 0 ? ' active' : '');
       link.href = '#cat-' + cat.id;
       link.dataset.target = cat.id;
-      link.textContent = SHORT[cat.id] || cat.nome;
+      link.textContent = cat.nome;
       link.setAttribute('aria-label', 'Categoria ' + cat.nome);
       els.chips.appendChild(link);
     });
@@ -240,7 +239,6 @@
         applyFilter('');
       }
       setActiveChip(chip.dataset.target);
-      chip.scrollIntoView({ block: 'nearest', inline: 'center' });
     });
 
     els.menuRoot.addEventListener('click', function (e) {
